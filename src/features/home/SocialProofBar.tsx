@@ -34,7 +34,7 @@ function useCountUp(end: number, duration: number = 2000, decimals: number = 0) 
 
 export default function SocialProofBar() {
   const animatedRating = useCountUp(4.9, 1500, 1);
-  const animatedPatients = useCountUp(15000, 2000, 0);
+  const animatedPatients = useCountUp(3000, 2000, 0);
 
   return (
     <section className="py-4 px-4 w-full min-h-0">
@@ -51,7 +51,7 @@ export default function SocialProofBar() {
           </div>
           <div>
             <p className="font-bold text-xl leading-none text-dark-brand">
-              {animatedRating} <span className="text-primary/60 font-semibold text-sm">(1,200+ Reviews)</span>
+              {animatedRating} <span className="text-primary/60 font-semibold text-sm">(300+ Reviews)</span>
             </p>
             <p className="text-[10px] text-primary/60 font-bold uppercase tracking-widest mt-1">Google Reviews</p>
           </div>
@@ -59,10 +59,10 @@ export default function SocialProofBar() {
 
         {/* Grayscale Affiliations */}
         <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 opacity-55 grayscale hover:grayscale-0 transition-all select-none scale-90">
-          <span className="text-xl font-black tracking-tighter text-dark-brand">ADA</span>
-          <span className="text-xl font-black tracking-tighter text-dark-brand">AAID</span>
-          <span className="text-xl font-black tracking-tighter italic text-dark-brand">Delta Dental</span>
-          <span className="text-xl font-black tracking-tighter text-dark-brand">Aetna</span>
+          <span className="text-xl font-black tracking-tighter text-dark-brand">Personalized Care</span>
+          <span className="text-xl font-black tracking-tighter text-dark-brand">Family-Friendly</span>
+          <span className="text-xl font-black tracking-tighter italic text-dark-brand">Modern Tech</span>
+          <span className="text-xl font-black tracking-tighter text-dark-brand">Gentle Dentistry</span>
         </div>
 
         {/* Milestones */}

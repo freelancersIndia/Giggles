@@ -11,7 +11,7 @@ export default function LeadDoctor() {
             <div className="absolute -inset-4 bg-primary/5 rounded-[4rem] rotate-3 pointer-events-none"></div>
             <div className="relative rounded-[3.5rem] overflow-hidden border-8 border-white shadow-2xl aspect-[4/5] lg:aspect-square">
               <img 
-                alt="Dr. Elena Vance portrait" 
+                alt="Dr. Hanisha Adusumilli portrait" 
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" 
                 loading="lazy"
                 src="/images/dr_sarah_portrait.png"
@@ -26,8 +26,8 @@ export default function LeadDoctor() {
                   <span className="material-symbols-outlined text-xl text-dark-brand">workspace_premium</span>
                 </div>
                 <div>
-                  <p className="text-xs font-black uppercase tracking-widest text-primary">15+ Years</p>
-                  <p className="text-sm font-bold text-dark-brand">Clinical Excellence</p>
+                  <p className="text-xs font-black uppercase tracking-widest text-primary">M.D.S. Specialty</p>
+                  <p className="text-sm font-bold text-dark-brand">Pediatric Dentist</p>
                 </div>
               </div>
             </div>
@@ -39,14 +39,14 @@ export default function LeadDoctor() {
               Meet Our Lead Dentist
             </span>
             <h2 className="text-5xl lg:text-6xl font-bold text-dark-brand mb-4 leading-tight tracking-tight">
-              Dr. Elena Vance
+              Dr. Hanisha Adusumilli
             </h2>
             <p className="text-xl font-bold text-secondary mb-8">
-              Lead Cosmetic Dentist &amp; Clinical Director
+              M.D.S. Pediatric Dentist &amp; Clinical Director
             </p>
             <div className="w-20 h-1.5 bg-primary/20 rounded-full mb-8"></div>
             <p className="text-primary/70 text-base md:text-lg leading-relaxed mb-12 max-w-xl font-medium">
-              With over 15 years of experience in aesthetic dentistry, Dr. Elena Vance is dedicated to crafting smiles that are as healthy as they are beautiful. Her patient-first approach and mastery of digital dentistry have made her a leader in the field.
+              Dr. Hanisha Adusumilli is a dedicated Pediatric Dentist (M.D.S.) committed to providing gentle, compassionate, and ethical dental care for children and families. Established in August 2023, Giggles Dental Care in Vijayawada represents her vision of patient-centered, stress-free dentistry. She specializes in preventive care, behavior management, and pediatric treatments, ensuring that every child leaves with a healthy and happy smile.
             </p>
             
             <div className="flex flex-wrap items-center gap-8">
@@ -54,7 +54,7 @@ export default function LeadDoctor() {
                 Book a Consultation
               </button>
               <div className="flex flex-col select-none">
-                <span className="font-serif italic text-3xl text-dark-brand/80 leading-none">Elena Vance</span>
+                <span className="font-serif italic text-3xl text-dark-brand/80 leading-none">Dr. Hanisha A.</span>
                 <span className="text-[10px] font-black uppercase tracking-widest text-primary/40 mt-2">
                   Official Signature
                 </span>

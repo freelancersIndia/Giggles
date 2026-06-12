@@ -39,14 +39,14 @@ export default function Navbar() {
               Home
             </span>
           </Link>
-          <Link href="#contribution">
+          <Link href="#about">
             <span className="text-sm font-semibold text-primary/70 hover:text-primary transition-colors cursor-pointer">
-              Contribution
+              About
             </span>
           </Link>
-          <Link href="#mission">
+          <Link href="#specialties">
             <span className="text-sm font-semibold text-primary/70 hover:text-primary transition-colors cursor-pointer">
-              Our Mission
+              Services
             </span>
           </Link>
         </div>
@@ -60,14 +60,14 @@ export default function Navbar() {
 
         {/* Right Side Links & CTA */}
         <div className="hidden lg:flex items-center gap-6">
-          <Link href="/#tech">
+          <Link href="#tech">
             <span className="text-sm font-semibold text-primary/70 hover:text-primary transition-colors cursor-pointer">
-              Solutions
+              Our Tech
             </span>
           </Link>
-          <Link href="#projects">
+          <Link href="#faq">
             <span className="text-sm font-semibold text-primary/70 hover:text-primary transition-colors cursor-pointer">
-              Projects
+              FAQs
             </span>
           </Link>
           <ThemeSwitcher />
@@ -107,24 +107,24 @@ export default function Navbar() {
               Home
             </div>
           </Link>
-          <Link href="#contribution" onClick={() => setIsMobileMenuOpen(false)}>
+          <Link href="#about" onClick={() => setIsMobileMenuOpen(false)}>
             <div className="p-4 rounded-2xl bg-surface-container-low font-semibold text-center text-primary hover:bg-surface-container-high transition-all">
-              Contribution
+              About
             </div>
           </Link>
-          <Link href="#mission" onClick={() => setIsMobileMenuOpen(false)}>
+          <Link href="#specialties" onClick={() => setIsMobileMenuOpen(false)}>
             <div className="p-4 rounded-2xl bg-surface-container-low font-semibold text-center text-primary hover:bg-surface-container-high transition-all">
-              Our Mission
+              Services
             </div>
           </Link>
-          <Link href="/#tech" onClick={() => setIsMobileMenuOpen(false)}>
+          <Link href="#tech" onClick={() => setIsMobileMenuOpen(false)}>
             <div className="p-4 rounded-2xl bg-surface-container-low font-semibold text-center text-primary hover:bg-surface-container-high transition-all">
-              Solutions
+              Our Tech
             </div>
           </Link>
-          <Link href="#projects" onClick={() => setIsMobileMenuOpen(false)}>
+          <Link href="#faq" onClick={() => setIsMobileMenuOpen(false)}>
             <div className="p-4 rounded-2xl bg-surface-container-low font-semibold text-center text-primary hover:bg-surface-container-high transition-all">
-              Projects
+              FAQs
             </div>
           </Link>
           <Link href="#appointment" onClick={() => setIsMobileMenuOpen(false)}>

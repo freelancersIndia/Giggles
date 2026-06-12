@@ -59,13 +59,13 @@ export default function HeroSection() {
           <div className="flex items-center gap-2 bg-white/20 backdrop-blur-lg border border-white/30 w-fit px-4 py-1.5 rounded-2xl mb-6">
             <span className="w-2 h-2 rounded-full bg-secondary active-dot-pulse"></span>
             <span className="text-[10px] font-bold text-white uppercase tracking-widest">
-              24/7 Service Available
+              Pediatric &amp; Family Dentistry in Vijayawada
             </span>
           </div>
 
           {/* Heading */}
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.12] mb-6 drop-shadow-md max-w-3xl tracking-tight">
-            Daily Dental Care<br className="hidden md:inline" />for a Healthy Smile
+            Gentle &amp; Personalized Dental Care<br className="hidden md:inline" /> for Your Entire Family
           </h1>
 
           {/* CTA Buttons */}
@@ -98,9 +98,9 @@ export default function HeroSection() {
               />
             </div>
             <div className="text-left">
-              <p className="text-xs font-bold text-dark-brand">More than 2M+ Doctors</p>
+              <p className="text-xs font-bold text-dark-brand">Pediatric Specialist</p>
               <p className="text-[9px] text-primary/75 font-bold uppercase tracking-wider leading-none mt-0.5">
-                trusted in your local area
+                Dr. Hanisha Adusumilli, MDS
               </p>
             </div>
             <div className="w-7 h-7 rounded-full bg-primary/10 flex items-center justify-center text-primary ml-1 group hover:bg-primary hover:text-white transition-all cursor-pointer">
@@ -113,24 +113,24 @@ export default function HeroSection() {
         <div className="absolute top-1/2 -translate-y-1/2 right-12 hidden xl:block z-20">
           <div className="glass-card p-5 rounded-[2rem] w-72 shadow-2xl animate-soft-bounce border-white/50">
             <div className="flex justify-between items-center mb-4">
-              <span className="text-[10px] font-black uppercase tracking-widest text-primary/50">Insights</span>
-              <span className="text-[10px] text-green-600 font-bold bg-green-100 px-3 py-1 rounded-xl">+20%</span>
+              <span className="text-[10px] font-black uppercase tracking-widest text-primary/50">Patient Care</span>
+              <span className="text-[10px] text-green-600 font-bold bg-green-100 px-3 py-1 rounded-xl">Top Rated</span>
             </div>
             <div className="flex items-center gap-4 mb-4">
               <img 
-                alt="Junaki Profile" 
+                alt="Giggles Care" 
                 className="w-10 h-10 rounded-xl object-cover shadow-sm" 
                 src="/images/patient_reviewer.png" 
               />
               <div>
-                <p className="text-sm font-bold text-dark-brand">Junaki</p>
-                <p className="text-xs text-primary/60 font-semibold">32 y.o Female</p>
+                <p className="text-sm font-bold text-dark-brand">Ethical Dentistry</p>
+                <p className="text-xs text-primary/60 font-semibold">Kamayyathopu, Vijayawada</p>
               </div>
             </div>
-            <p className="text-[9px] text-primary/40 font-bold uppercase mb-1">Monthly Report</p>
+            <p className="text-[9px] text-primary/40 font-bold uppercase mb-1">Patient Trust</p>
             <div className="flex items-baseline gap-1 mb-3">
-              <span className="text-3xl font-bold text-primary">90</span>
-              <span className="text-xs text-primary/50 font-bold">mg/dL</span>
+              <span className="text-3xl font-bold text-primary">99</span>
+              <span className="text-xs text-primary/50 font-bold">%</span>
             </div>
             <div className="h-12 w-full flex items-end gap-1.5 px-1">
               <div className="bg-secondary/30 w-full h-[50%] rounded-lg"></div>
@@ -145,7 +145,7 @@ export default function HeroSection() {
         {/* Bottom Carousel Dot Indicators */}
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-center z-20">
           <p className="text-white/95 text-xs font-bold tracking-wide flex items-center justify-center gap-3 select-none">
-            We are ready to serve you with pleasure.
+            Your comfort is our priority at Giggles Dental Care.
             <span className="flex gap-2">
               {HERO_IMAGES.map((_, idx) => (
                 <button

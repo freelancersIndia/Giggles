@@ -10,10 +10,10 @@ export default function TestimonialSection() {
           <div className="space-y-8">
             <div>
               <span className="text-xs font-bold text-primary uppercase tracking-[0.4em] mb-4 block">
-                Voices Behind The Smiles
+                Patient Testimonials
               </span>
               <h2 className="font-bold text-4xl md:text-5xl lg:text-6xl text-dark-brand leading-tight tracking-tight">
-                Emotionally Resonant Outcomes.
+                Real Reviews from Happy Families
               </h2>
             </div>
             
@@ -26,23 +26,23 @@ export default function TestimonialSection() {
                 format_quote
               </span>
               <p className="text-dark-brand text-lg md:text-xl font-medium leading-relaxed mb-8 pr-12">
-                "I used to hide my teeth in photos. Now, I'm the first to smile. The laser system at Giggles treated me like family."
+                "Every patient review tells a story of care and trust. This space is reserved for genuine experiences from our patients at Giggles Dental Care."
               </p>
               <div className="flex items-center gap-4">
                 <img 
                   className="w-14 h-14 rounded-full object-cover shadow-sm" 
                   src="/images/patient_reviewer.png" 
-                  alt="Catherine J. portrait" 
+                  alt="Patient Reviewer placeholder" 
                 />
                 <div>
-                  <p className="font-bold text-dark-brand">Catherine J.</p>
-                  <p className="text-xs text-primary/60 font-semibold">Tech Executive</p>
+                  <p className="font-bold text-dark-brand">Patient Story</p>
+                  <p className="text-xs text-primary/60 font-semibold">Verified Feedback</p>
                 </div>
               </div>
             </div>
             
             <button className="bg-primary text-white px-8 py-4 rounded-full font-bold shadow-lg hover:bg-primary/95 transition-all hover:-translate-y-0.5 active:scale-95">
-              See All Success Stories
+              Read Google Reviews
             </button>
           </div>
 
@@ -57,10 +57,10 @@ export default function TestimonialSection() {
                   ))}
                 </div>
                 <p className="text-primary/70 text-sm md:text-base italic mb-6 leading-relaxed font-semibold">
-                  "The robotic precision was unlike any dental visit I've had. Truly painless."
+                  "Genuine Google Review placeholder. Real testimonials from our patients in Vijayawada will be displayed here."
                 </p>
               </div>
-              <p className="font-bold text-xs uppercase tracking-widest text-dark-brand">Mark R.</p>
+              <p className="font-bold text-xs uppercase tracking-widest text-dark-brand">Google Review</p>
             </div>
 
             {/* Sarah M. Card (Vertical Offset) */}
@@ -72,10 +72,10 @@ export default function TestimonialSection() {
                   ))}
                 </div>
                 <p className="text-primary/70 text-sm md:text-base italic mb-6 leading-relaxed font-semibold">
-                  "As a mother, finding a dentist my kids love was vital. They actually look forward to appointments!"
+                  "Patient experience placeholder. Real feedback regarding our pediatric and family dental care will be shown here."
                 </p>
               </div>
-              <p className="font-bold text-xs uppercase tracking-widest text-dark-brand">Sarah M.</p>
+              <p className="font-bold text-xs uppercase tracking-widest text-dark-brand">Patient Feedback</p>
             </div>
           </div>
 

@@ -8,24 +8,39 @@ export default function FAQSection() {
 
   const faqs = [
     {
-      q: "Does laser dentistry really not use needles?",
-      a: "For many procedures like cavity prep, our Solea laser system allows us to work without anesthesia or injections. This means zero needles and zero post-treatment numbness.",
+      q: "Which dental treatments do you offer?",
+      a: "We offer a wide range of services including Pediatric Dentistry, Dental Implants, Root Canal Treatment, Crowns & Bridges, Smile Designing, Tooth Alignment, Teeth Whitening, Wisdom Tooth Removal, Invisalign Aligners, and Oral Surgical Procedures.",
+      category: "Treatments",
+    },
+    {
+      q: "Do you provide pediatric dental care?",
+      a: "Yes! Dr. Hanisha Adusumilli is a specialized Pediatric Dentist (M.D.S). We provide child-friendly preventive and therapeutic treatments designed specifically to make children feel safe, comfortable, and positive about their dental health.",
+      category: "Pediatric",
+    },
+    {
+      q: "How often should I visit a dentist?",
+      a: "We recommend visiting Giggles Dental Care every six months for a routine checkup and cleaning. Regular visits help us monitor your oral health, prevent cavities, and catch any potential concerns early.",
       category: "General",
     },
     {
-      q: "Do you accept out-of-network insurance?",
-      a: "Yes, we process claims for most major PPO providers and offer flexible financing options for cosmetic procedures that may not be covered by standard insurance.",
-      category: "Billing",
-    },
-    {
-      q: "How long does a smile transformation take?",
-      a: "Depending on the complexity, a smile transformation can range from 1 session (for smart whitening) to 12 weeks (for full bio-aesthetic reconstruction and implants).",
+      q: "Are dental treatments painful?",
+      a: "At Giggles, we practice gentle dentistry. We use modern, comfortable treatment methods and gentle diagnostic tools to minimize discomfort. For pediatric patients, we use specialized behavior management to ensure a completely stress-free experience.",
       category: "General",
     },
     {
-      q: "Is the robotic implant procedure safe?",
-      a: "Absolutely. Our robotic-assisted implant systems work under the direct supervision and absolute control of our surgical specialists, ensuring sub-millimeter precision.",
-      category: "Emergency",
+      q: "Do you offer Invisalign aligners?",
+      a: "Yes, we offer Invisalign and clear aligner treatments in Vijayawada. They are clear, removable, and comfortable custom-made aligners that straighten your teeth discreetly.",
+      category: "Treatments",
+    },
+    {
+      q: "When should wisdom teeth be removed?",
+      a: "Wisdom teeth are typically removed if they are impacted, cause pain, crowd neighboring teeth, or develop decay. We evaluate your jaw structure using digital radiography to determine if extraction is necessary.",
+      category: "Treatments",
+    },
+    {
+      q: "How do I book an appointment?",
+      a: "You can easily book an appointment by calling us at +91 8142648649 or by emailing us at giggles.dentalhygiene@gmail.com. You can also visit our clinic at Kamayyathopu, Vijayawada.",
+      category: "General",
     },
   ];
 
@@ -48,12 +63,12 @@ export default function FAQSection() {
             Commonly Asked
           </h2>
           <p className="text-primary/60 text-base md:text-lg mb-10 leading-relaxed font-semibold">
-            We believe in radical transparency. If you don't find your answer here, our clinical concierge is ready to chat.
+            We believe in clear and honest communication. If you have any other questions, feel free to contact us.
           </p>
           
           {/* Tab Categories */}
           <div className="flex flex-wrap gap-3">
-            {["General", "Billing", "Emergency"].map((tab) => (
+            {["General", "Treatments", "Pediatric"].map((tab) => (
               <button
                 key={tab}
                 onClick={() => {

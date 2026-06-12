@@ -3,40 +3,40 @@ import React from "react";
 export default function PathPerfection() {
   const steps = [
     {
-      title: "Schedule Consultation",
-      desc: "Book your initial digital scan through our easy online portal.",
+      title: "Schedule Appointment",
+      desc: "Easily book your visit online or call us directly to select a convenient date and time.",
       icon: "calendar_month",
       bgColor: "bg-surface-container-low border border-primary/5",
       iconColor: "text-primary bg-primary/10",
       offset: false,
     },
     {
-      title: "Meet Specialist",
-      desc: "A face-to-face deep dive with Dr. Vance on your aesthetic goals.",
+      title: "Consultation",
+      desc: "Meet Dr. Hanisha for a gentle examination of your teeth, gums, and overall oral health.",
       icon: "stethoscope",
       bgColor: "bg-white border border-primary/5 shadow-md",
       iconColor: "text-secondary bg-secondary/15",
       offset: true,
     },
     {
-      title: "Treatment Plan",
-      desc: "A hyper-personalized 3D roadmap showing your future smile.",
+      title: "Personalized Plan",
+      desc: "Receive an honest, ethical, and clear treatment plan tailored to your specific needs and budget.",
       icon: "architecture",
       bgColor: "bg-surface-container-low border border-primary/5",
       iconColor: "text-primary bg-primary/10",
       offset: false,
     },
     {
-      title: "Compassionate Care",
-      desc: "Painless treatment using our laser and robotic-assisted systems.",
+      title: "Gentle Treatment",
+      desc: "Relax in our modern clinic as we deliver precise treatments with your comfort in mind.",
       icon: "favorite",
       bgColor: "bg-white border border-primary/5 shadow-md",
       iconColor: "text-secondary bg-secondary/15",
       offset: true,
     },
     {
-      title: "Transformation",
-      desc: "Walk out with the confident, healthy smile you've always wanted.",
+      title: "Smile Maintenance",
+      desc: "Receive personalized care tips and schedule periodic checkups to protect your smile for life.",
       icon: "auto_awesome",
       bgColor: "bg-primary text-white shadow-xl",
       iconColor: "text-white bg-white/20",
@@ -54,7 +54,7 @@ export default function PathPerfection() {
             The Experience
           </span>
           <h2 className="text-5xl md:text-6xl font-bold text-dark-brand mb-6 tracking-tight">
-            Your Path to Perfection
+            Your Patient Journey
           </h2>
         </div>
 

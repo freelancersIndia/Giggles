@@ -3,33 +3,33 @@ import React from "react";
 export default function SpecialtiesSlider() {
   const row1 = [
     {
-      title: "Precision Care",
-      desc: "Ultra-high resolution imaging.",
-      icon: "biotech",
+      title: "Smile Designing",
+      desc: "Tailored aesthetic treatments.",
+      icon: "auto_fix_high",
       shape: "shape-1",
       bgColor: "bg-primary text-white",
       iconColor: "text-white",
     },
     {
-      title: "Family First",
-      desc: "Specialized pediatric wings.",
-      icon: "family_restroom",
+      title: "Tooth Alignment",
+      desc: "Braces and aligner solutions.",
+      icon: "grid_on",
       shape: "shape-2",
       bgColor: "bg-surface-container-low border border-primary/10 text-dark-brand shadow-sm",
       iconColor: "text-secondary",
     },
     {
-      title: "Certified Tech",
-      desc: "FDA-approved laser protocols.",
-      icon: "verified",
+      title: "Teeth Whitening",
+      desc: "Safe and effective brightening.",
+      icon: "flare",
       shape: "shape-3",
       bgColor: "bg-primary text-white",
       iconColor: "text-white",
     },
     {
-      title: "Expert Team",
-      desc: "Global specialist staff.",
-      icon: "groups",
+      title: "Wisdom Tooth Removal",
+      desc: "Gentle, comfortable extractions.",
+      icon: "medical_services",
       shape: "shape-4",
       bgColor: "bg-surface-container-low border border-primary/10 text-dark-brand shadow-sm",
       iconColor: "text-secondary",
@@ -38,33 +38,33 @@ export default function SpecialtiesSlider() {
 
   const row2 = [
     {
-      title: "Oral Surgery",
-      desc: "Minimally invasive surgery.",
-      icon: "medical_services",
+      title: "Invisalign Aligners",
+      desc: "Clear, removable teeth straighteners.",
+      icon: "check_circle",
       shape: "shape-4",
       bgColor: "bg-surface-container-low border border-primary/10 text-dark-brand shadow-sm",
       iconColor: "text-secondary",
     },
     {
-      title: "Digital X-Ray",
-      desc: "Ultra-low radiation scans.",
-      icon: "grid_on",
+      title: "Crowns & Bridges",
+      desc: "Natural-looking tooth restorations.",
+      icon: "shield",
       shape: "shape-3",
       bgColor: "bg-primary text-white",
       iconColor: "text-white",
     },
     {
-      title: "Hygiene Spa",
-      desc: "Relaxing deep clean sessions.",
-      icon: "spa",
+      title: "Oral Surgery",
+      desc: "Sterile surgical procedures.",
+      icon: "health_and_safety",
       shape: "shape-2",
       bgColor: "bg-surface-container-low border border-primary/10 text-dark-brand shadow-sm",
       iconColor: "text-secondary",
     },
     {
-      title: "Holistic Care",
-      desc: "Integrating full body wellness.",
-      icon: "health_and_safety",
+      title: "Preventive Care",
+      desc: "Cleanings and cavity prevention.",
+      icon: "spa",
       shape: "shape-1",
       bgColor: "bg-primary text-white",
       iconColor: "text-white",
@@ -81,10 +81,10 @@ export default function SpecialtiesSlider() {
         <div className="flex flex-col md:flex-row justify-between items-end mb-8 gap-6">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-dark-brand mb-2 tracking-tight leading-none">
-              Our Specialties
+              Additional Dental Solutions
             </h2>
             <p className="text-primary/60 text-xs md:text-sm font-semibold max-w-xl">
-              Focused expertise tailored to your life stage and health goals.
+              From alignment to surgical care, we provide specialized dental care in Vijayawada.
             </p>
           </div>
           <a href="#tech">

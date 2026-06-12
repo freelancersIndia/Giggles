@@ -7,35 +7,41 @@ export default function TrustedExcellence() {
         <h3 className="text-xl md:text-2xl font-bold text-dark-brand mb-12 uppercase tracking-widest">
           Trusted Excellence
         </h3>
-        <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16 opacity-40 grayscale select-none">
+        <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16 opacity-50 select-none">
           <div className="flex flex-col items-center gap-2">
-            <span className="text-3xl font-black tracking-tighter text-dark-brand">ADA</span>
+            <span className="material-symbols-outlined text-4xl text-primary">assignment</span>
             <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
-              American Dental Assoc.
+              Personalized Care
             </span>
           </div>
           <div className="flex flex-col items-center gap-2">
-            <span className="material-symbols-outlined text-4xl text-dark-brand">verified_user</span>
+            <span className="material-symbols-outlined text-4xl text-primary">groups</span>
             <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
-              HIPAA Compliant
+              Experienced Team
             </span>
           </div>
           <div className="flex flex-col items-center gap-2">
-            <span className="text-3xl font-black tracking-tighter text-dark-brand">ISO</span>
+            <span className="material-symbols-outlined text-4xl text-primary">biotech</span>
             <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
-              Medical Quality Cert.
+              Modern Equipment
             </span>
           </div>
           <div className="flex flex-col items-center gap-2">
-            <span className="material-symbols-outlined text-4xl text-dark-brand">star_rate</span>
+            <span className="material-symbols-outlined text-4xl text-primary">child_care</span>
             <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
-              5-Star Health Rating
+              Family-Friendly
             </span>
           </div>
           <div className="flex flex-col items-center gap-2">
-            <span className="material-symbols-outlined text-4xl text-dark-brand">biotech</span>
+            <span className="material-symbols-outlined text-4xl text-primary">verified</span>
             <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
-              Bio-Aesthetic Tech
+              Ethical Dentistry
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2">
+            <span className="material-symbols-outlined text-4xl text-primary">spa</span>
+            <span className="text-[10px] font-bold uppercase tracking-widest text-primary/65">
+              Patient Comfort
             </span>
           </div>
         </div>

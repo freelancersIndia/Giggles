@@ -13,7 +13,7 @@ export default function Footer() {
               <Logo />
             </div>
             <p className="text-white/60 text-sm leading-relaxed max-w-xs">
-              Pioneering the future of digital dentistry with a blend of clinical precision and boutique hospitality. Your smile is our signature.
+              A modern, patient-focused, and family-friendly dental clinic in Vijayawada combining pediatric expertise, gentle dentistry, and personalized care.
             </p>
             <div className="flex gap-4">
               <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-dark-brand transition-colors cursor-pointer">
@@ -22,9 +22,9 @@ export default function Footer() {
               <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-dark-brand transition-colors cursor-pointer">
                 <span className="material-symbols-outlined text-sm">share</span>
               </div>
-              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-dark-brand transition-colors cursor-pointer">
+              <a href="mailto:giggles.dentalhygiene@gmail.com" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-dark-brand transition-colors cursor-pointer">
                 <span className="material-symbols-outlined text-sm">mail</span>
-              </div>
+              </a>
             </div>
           </div>
 
@@ -32,41 +32,41 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-lg mb-8 text-white">The Practice</h4>
             <ul className="space-y-4 text-white/60 text-sm">
-              <li><a className="hover:text-secondary transition-colors" href="#lead-doctor">Meet the Doctors</a></li>
-              <li><a className="hover:text-secondary transition-colors" href="#tech">Our Technologies</a></li>
-              <li><a className="hover:text-secondary transition-colors" href="#research">Clinical Research</a></li>
-              <li><a className="hover:text-secondary transition-colors" href="#affiliations">Affiliations</a></li>
-              <li><a className="hover:text-secondary transition-colors" href="#careers">Careers</a></li>
+              <li><a className="hover:text-secondary transition-colors" href="#lead-doctor">Meet the Doctor</a></li>
+              <li><a className="hover:text-secondary transition-colors" href="#tech">Our Tech</a></li>
+              <li><a className="hover:text-secondary transition-colors" href="#specialties">Core Services</a></li>
+              <li><a className="hover:text-secondary transition-colors" href="#faq">FAQs</a></li>
+              <li><a className="hover:text-secondary transition-colors" href="#appointment">Contact Us</a></li>
             </ul>
           </div>
 
-          {/* Column 3: Emergency Info */}
+          {/* Column 3: Contact Info */}
           <div>
-            <h4 className="font-bold text-lg mb-8 text-white">Emergency Hub</h4>
+            <h4 className="font-bold text-lg mb-8 text-white">Clinic Details</h4>
             <ul className="space-y-6 text-white/60 text-sm">
               <li className="flex items-start gap-3">
                 <span className="material-symbols-outlined text-secondary">call</span>
-                <span>+1 (800) SMILE-NOW</span>
+                <a href="tel:+918142648649" className="hover:text-secondary">+91 8142648649</a>
               </li>
               <li className="flex items-start gap-3">
                 <span className="material-symbols-outlined text-secondary">location_on</span>
-                <span>72nd Clinical Ave, West Side</span>
+                <span>10-27/2, 2nd Floor, Sri Kumara Nilayam, Beside Varun Bajaj Showroom, Kamayyathopu, Padmaja Nagar Center, Vijayawada, AP – 520007</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="material-symbols-outlined text-secondary">schedule</span>
-                <span>Mon-Fri: 8am - 8pm</span>
+                <span>Mon-Sat: 10:00 AM - 8:00 PM</span>
               </li>
               <li className="flex items-start gap-3">
-                <span className="material-symbols-outlined text-secondary">emergency</span>
-                <span className="text-secondary font-bold">24/7 Urgent Care</span>
+                <span className="material-symbols-outlined text-secondary">verified_user</span>
+                <span className="text-secondary font-bold">Pediatric &amp; Family Care</span>
               </li>
             </ul>
           </div>
 
           {/* Column 4: Digest Signup */}
           <div>
-            <h4 className="font-bold text-lg mb-8 text-white">The Digest</h4>
-            <p className="text-white/60 text-sm mb-6">Stay informed about the latest in bio-aesthetic dentistry.</p>
+            <h4 className="font-bold text-lg mb-8 text-white">Stay Connected</h4>
+            <p className="text-white/60 text-sm mb-6">Get dental care tips and updates from our specialists.</p>
             <div className="relative">
               <input 
                 className="w-full bg-white/10 border-none rounded-2xl py-4 px-6 text-sm text-white placeholder-white/40 focus:ring-2 focus:ring-secondary focus:outline-none" 
@@ -83,10 +83,10 @@ export default function Footer() {
 
         {/* Bottom copyright */}
         <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold uppercase tracking-widest text-white/40">
-          <p>© 2024 Giggles Dental Care. All Rights Reserved.</p>
+          <p>© 2026 Giggles Dental Care. All Rights Reserved.</p>
           <div className="flex gap-8">
             <a className="hover:text-white transition-colors" href="#privacy">Privacy Policy</a>
-            <a className="hover:text-white transition-colors" href="#terms">Terms of Clinical Service</a>
+            <a className="hover:text-white transition-colors" href="#terms">Terms of Service</a>
             <a className="hover:text-white transition-colors" href="#rights">Patient Rights</a>
           </div>
         </div>

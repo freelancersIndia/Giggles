@@ -7,19 +7,19 @@ export default function AppointmentCTA() {
         
         <div className="p-8 md:p-16 lg:p-20 lg:w-3/5 z-20">
           <h2 className="text-white font-bold text-4xl md:text-5xl mb-6 tracking-tight leading-tight">
-            Experience the future of your smile today.
+            Take the First Step Toward a Healthy Smile.
           </h2>
           <p className="text-white/70 text-base md:text-lg mb-10 max-w-lg leading-relaxed font-semibold">
-            Our specialists are ready to provide a consultation using our advanced diagnostic equipment. Zero stress, maximum precision.
+            Schedule a consultation with Dr. Hanisha Adusumilli to discuss your family's dental needs. We provide gentle, ethical treatments in Kamayyathopu, Vijayawada.
           </p>
           <div className="flex flex-wrap gap-4">
             <button className="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-primary/20">
               Book a Consultation
               <span className="material-symbols-outlined text-lg">calendar_month</span>
             </button>
-            <button className="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-4 rounded-full font-semibold text-sm transition-all active:scale-95">
-              View Pricing
-            </button>
+            <a href="tel:+918142648649" className="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-4 rounded-full font-semibold text-sm transition-all active:scale-95 flex items-center justify-center">
+              Call +91 8142648649
+            </a>
           </div>
         </div>
 
@@ -41,11 +41,11 @@ export default function AppointmentCTA() {
                   className="w-10 h-10 rounded-full object-cover border border-white/10" 
                   loading="lazy"
                   src="/images/dr_sarah_avatar.png" 
-                  alt="Dr. Sarah Jenkins avatar" 
+                  alt="Dr. Hanisha Adusumilli avatar" 
                 />
                 <div>
                   <p className="text-white/60 text-[10px] uppercase tracking-wider font-bold">Assigned Dr.</p>
-                  <p className="text-white text-sm font-semibold mt-0.5">Dr. Sarah Jenkins</p>
+                  <p className="text-white text-sm font-semibold mt-0.5">Dr. Hanisha A.</p>
                 </div>
               </div>
               

@@ -38,7 +38,7 @@ export default function CollageSection() {
               <div className="absolute inset-0 bg-gradient-to-t from-dark-brand/80 via-transparent to-transparent pointer-events-none z-10"></div>
               
               <div className="absolute inset-x-0 bottom-0 p-6 md:p-8 text-white z-20">
-                <p className="text-xl md:text-2xl font-bold mb-4">For a lifetime of<br />smiles!</p>
+                <p className="text-xl md:text-2xl font-bold mb-4">Caring for your<br />family's smiles!</p>
                 <div className="w-12 h-12 rounded-full border-2 border-white/30 flex items-center justify-center bg-white/10 backdrop-blur-md cursor-pointer hover:bg-secondary hover:text-dark-brand hover:border-transparent transition-all shadow-md">
                   <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20">
                     <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"></path>
@@ -52,40 +52,40 @@ export default function CollageSection() {
           <div className="lg:w-1/2 space-y-8 w-full">
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
               <p className="text-primary/70 text-base md:text-lg flex-1 leading-relaxed font-semibold">
-                On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment.
+                At Giggles Dental Care, we believe that dental visits should be something to smile about. By focusing on preventive care, patient comfort, and long-term oral health, we help you and your children maintain healthy smiles in a warm, welcoming space.
               </p>
               <div className="flex flex-col gap-3 w-full sm:w-auto">
                 <button className="bg-dark-brand text-white px-8 py-3.5 rounded-3xl text-sm font-bold flex items-center justify-center gap-2 shadow-lg hover:bg-primary transition-all active:scale-95">
-                  Get Started 
+                  Book Appointment 
                   <svg className="w-4 h-4 rotate-45" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                     <path d="M5 10l7-7m0 0l7 7m-7-7v18" strokeLinecap="round" strokeLinejoin="round"></path>
                   </svg>
                 </button>
                 <button className="bg-white border-2 border-primary/10 text-dark-brand px-8 py-3.5 rounded-3xl text-sm font-bold shadow-sm hover:bg-surface transition-all active:scale-95">
-                  Learn More
+                  Explore Services
                 </button>
               </div>
             </div>
 
-            {/* Dr. Kathy Lee & Modern Anesthetic Sub Grid */}
+            {/* Dr. Hanisha Adusumilli & Modern Anesthetic Sub Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {/* Dr. Kathy Lee profile */}
+              {/* Dr. Hanisha Adusumilli profile */}
               <div className="bg-white p-6 rounded-[2rem] border border-primary/5 shadow-xl shadow-primary/5 group overflow-hidden flex flex-col justify-between">
                 <div>
                   <div className="flex justify-between items-start mb-4 gap-4">
                     <div>
-                      <h3 className="font-bold text-lg text-dark-brand leading-snug">Dr. Kathy Lee</h3>
-                      <span className="text-[10px] text-primary font-black uppercase tracking-wider">Expert Surgeon</span>
+                      <h3 className="font-bold text-lg text-dark-brand leading-snug">Dr. Hanisha A.</h3>
+                      <span className="text-[10px] text-primary font-black uppercase tracking-wider">MDS Pediatric Dentist</span>
                     </div>
                     <img 
-                      alt="Dr. Kathy Lee portrait" 
+                      alt="Dr. Hanisha Adusumilli portrait" 
                       className="w-14 h-14 rounded-2xl object-cover grayscale group-hover:grayscale-0 transition-all duration-500 shadow-sm" 
                       loading="lazy"
-                      src="/images/collage_surgery.png" 
+                      src="/images/dr_sarah_portrait.png" 
                     />
                   </div>
                   <p className="text-xs text-primary/60 leading-relaxed font-semibold italic mb-4">
-                    "We denounce with righteous indignation and dislike men who are so beguiled..."
+                    "Every child deserves a warm, positive start to their oral health journey. We make dental care gentle and stress-free."
                   </p>
                 </div>
                 
@@ -96,7 +96,7 @@ export default function CollageSection() {
                     <span className="w-7 h-7 rounded-full bg-white/30 border border-white/50"></span>
                   </div>
                   <span className="text-[9px] text-dark-brand font-black uppercase tracking-wider">
-                    10+ Team Members
+                    Established Aug 2023
                   </span>
                 </div>
               </div>
@@ -112,9 +112,9 @@ export default function CollageSection() {
                   />
                 </div>
                 <div>
-                  <h3 className="font-bold text-base text-dark-brand mb-1">Modern anesthetic</h3>
+                  <h3 className="font-bold text-base text-dark-brand mb-1">Gentle Dental Care</h3>
                   <p className="text-xs text-primary/60 leading-relaxed font-semibold">
-                    Over 50+ years of collective experience and modern techniques for pain-free treatment.
+                    We use modern, family-friendly techniques to make treatments comfortable for kids and adults alike.
                   </p>
                 </div>
               </div>
