@@ -1,0 +1,89 @@
+import React from "react";
+
+export default function DigitalDentistry() {
+  return (
+    <section className="py-24 px-4 bg-surface max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
+        
+        {/* Left Content */}
+        <div className="space-y-8">
+          <div className="bg-primary/5 border border-primary/10 w-fit px-4 py-1.5 rounded-full">
+            <span className="text-[10px] font-black text-primary uppercase tracking-widest">
+              24/7 CLINICAL EXCELLENCE
+            </span>
+          </div>
+          <h2 className="text-5xl md:text-6xl font-bold text-dark-brand leading-tight tracking-tight">
+            Pioneering the Future<br />of Digital Dentistry.
+          </h2>
+          <p className="text-primary/60 text-lg md:text-xl font-semibold leading-relaxed max-w-xl">
+            At Giggles Dental Care, we combine clinical precision with a warm, stress-free environment. Our modern facilities are equipped with industry-leading technology to ensure every patient receives world-class treatment tailored to their unique smile.
+          </p>
+          <div className="flex flex-wrap gap-4 pt-4">
+            <button className="bg-primary text-white px-8 md:px-10 py-4 md:py-5 rounded-full font-bold text-base md:text-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+              Book Your Scan
+            </button>
+            <button className="bg-white border-2 border-primary/10 text-primary px-8 md:px-10 py-4 md:py-5 rounded-full font-bold text-base md:text-lg hover:bg-surface-container-low transition-all active:scale-95">
+              View Solutions
+            </button>
+          </div>
+        </div>
+
+        {/* Right Grid - 2x2 Bento Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {/* Card 1 */}
+          <div className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-primary/5 flex flex-col gap-5 hover:scale-[1.02] transition-transform">
+            <div className="w-12 h-12 bg-primary/5 rounded-2xl flex items-center justify-center text-primary">
+              <span className="material-symbols-outlined text-2xl">biotech</span>
+            </div>
+            <div>
+              <h4 className="font-bold text-xl text-dark-brand mb-2">Precision Care</h4>
+              <p className="text-sm text-primary/60 leading-relaxed">
+                Advanced diagnostics for detailed oral mapping.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 2 */}
+          <div className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-primary/5 flex flex-col gap-5 hover:scale-[1.02] transition-transform">
+            <div className="w-12 h-12 bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary">
+              <span className="material-symbols-outlined text-2xl">family_restroom</span>
+            </div>
+            <div>
+              <h4 className="font-bold text-xl text-dark-brand mb-2">Family First</h4>
+              <p className="text-sm text-primary/60 leading-relaxed">
+                Gentle care designed for all age groups.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 3 (Accent Card - bg-primary, text-white) */}
+          <div className="bg-primary p-8 rounded-[2.5rem] shadow-xl flex flex-col gap-5 text-white hover:scale-[1.02] transition-transform">
+            <div className="w-12 h-12 bg-white/20 rounded-2xl flex items-center justify-center">
+              <span className="material-symbols-outlined text-2xl text-white">verified</span>
+            </div>
+            <div>
+              <h4 className="font-bold text-xl mb-2 text-white">Certified Tech</h4>
+              <p className="text-sm text-white/80 leading-relaxed">
+                FDA approved equipment and biocompatible materials.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 4 */}
+          <div className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-primary/5 flex flex-col gap-5 hover:scale-[1.02] transition-transform">
+            <div className="w-12 h-12 bg-primary/5 rounded-2xl flex items-center justify-center text-primary">
+              <span className="material-symbols-outlined text-2xl">groups</span>
+            </div>
+            <div>
+              <h4 className="font-bold text-xl text-dark-brand mb-2">Expert Team</h4>
+              <p className="text-sm text-primary/60 leading-relaxed">
+                Over 50+ years of combined dental expertise.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
